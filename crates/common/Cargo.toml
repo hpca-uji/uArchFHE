@@ -1,0 +1,25 @@
+[package]
+authors = ["Universitat Jaume I - HPC"]
+categories = ["science", "algorithms"]
+description = "Common library for Rust"
+documentation = "https://docs.rs/rns"
+edition.workspace = true
+keywords = ["Common"]
+license.workspace = true
+name = "common"
+readme.workspace = true
+repository = "https://github.com/mp-fhe/rust-common"
+version.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+
+[dependencies]
+rand = {workspace = true}
+log = {workspace = true}
+num-traits = {workspace = true}
+num-bigint = {workspace = true}
+num-integer = {workspace = true}
+num = { workspace = true }

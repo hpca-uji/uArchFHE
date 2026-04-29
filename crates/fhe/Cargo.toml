@@ -1,0 +1,30 @@
+[package]
+authors = ["Universitat Jaume I - HPC"]
+categories = ["science", "algorithms", "cryptography", "hardware-support"]
+description = "Fully Homomorphic Encryption library for Rust"
+documentation = "https://docs.rs/fhe"
+edition.workspace = true
+keywords = ["FHE", "CKKS", "BGV", "FGV"]
+license.workspace = true
+name = "fhe"
+readme.workspace = true
+repository = "https://github.com/mp-fhe/rust-fhe"
+version.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+default = []
+
+[dependencies]
+common = {path = "../common", version = "0.1.0"}
+shared = { path = "../ntt/shared" }
+ntt = {path = "../ntt", version = "0.1.0"}
+rand = {workspace = true}
+log = {workspace = true}
+rayon = {workspace = true}
+ndarray-linalg = {workspace = true}
+num-traits = {workspace = true}
+num = { workspace = true }
+rand_distr = "0.6.0"

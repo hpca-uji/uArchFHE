@@ -1,0 +1,50 @@
+[workspace]
+members = [
+    "crates/*",
+    "examples/*"
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Universitat Jaume I - HPC"]
+license = "MIT Or Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/mp-fhe/he-hpc"
+
+[workspace.lints.rust]
+unsafe_code = "warn"
+
+[workspace.dependencies]
+rand = "0.9.0"
+rand_distr = "0.5.1"
+log = "0.4.26"
+env_logger = "0.11.6"
+rayon = "1.10.0"
+ndarray = "0.16.1"
+ndarray-linalg = "0.17.0"
+num-traits = "0.2.19"
+simsimd = "6.4.0"
+lazy_static = "1.5.0"
+num-bigint = "0.4.6"
+num-integer = "0.1.46"
+num-prime = "0.4.4"
+sysinfo = "0.29"
+procfs = "0.15"
+num = "0.4.3"
+serde = "1.0.219"
+
+glam = { version = "0.32.1", default-features = false }
+bytemuck = { version = "1.25.0" }
+
+# Error handling
+thiserror = "2.0.18"
+anyhow = "1.0.102"
+
+[profile.dev]
+debug = 0
+
+[patch.crates-io]
+libm = { git = "https://github.com/rust-lang/libm", tag = "libm-v0.2.11" }
+num-traits = { git = "https://github.com/rust-num/num-traits", tag = "num-traits-0.2.19" }
