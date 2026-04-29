@@ -65,7 +65,7 @@ cargo build --release
 ### Run examples
 To run basic CKKS operations:
 ```shell
-cargo run -p basic-ckks-operations
+cargo run --release -p basic-ckks-operations
 ```
 
 ## Acknowledgements
