@@ -10,7 +10,7 @@ pub unsafe fn ntt_butterfly_rvv(u: &mut [u64], v: &mut [u64], w: u64, q: u64, q_
     core::arch::asm!(
     "1:", // Loop start label
     // Set vector length, e64, LMUL=2 (groups 2 registers at a time)
-    "vsetvli t0, {len}, e64, m2, ta, ma",
+    "vsetvli t0, {len}, e64, m2, ta, mu",
 
     "vle64.v v2, ({u_ptr})",
     "vle64.v v4, ({v_ptr})",
@@ -77,7 +77,7 @@ pub unsafe fn intt_butterfly_rvv(u: &mut [u64], v: &mut [u64], w: u64, q: u64, q
 
     core::arch::asm!(
     "1:",
-    "vsetvli t0, {len}, e64, m2, ta, ma",
+    "vsetvli t0, {len}, e64, m2, ta, mu",
 
     "vle64.v v2, ({u_ptr})",
     "vle64.v v4, ({v_ptr})",
